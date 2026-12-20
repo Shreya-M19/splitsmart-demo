@@ -1,8 +1,8 @@
 {
-  "name": "splitsmart-demo",
-  "version": "1.0.0",
+  "name": "contri-ttmm",
+  "version": "2.0.0",
   "private": true,
-  "description": "SplitSmart AI Demo — Natural-language group expense splitter built with Next.js 14, Gemini AI, and Supabase.",
+  "description": "contri_TTMM — Live natural-language group expense splitter and minimum-transfer settlement engine.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

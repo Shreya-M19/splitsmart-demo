@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'SplitSmart',
-  description: 'Split expenses with your group — the easy way.',
+  title: 'contri_TTMM — Live Group Contri & Settlement Engine',
+  description: 'Natural-language group expense splitting and minimum-transfer settlements.',
 };
 
 export const viewport = {
