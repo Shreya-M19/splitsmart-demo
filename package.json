@@ -1,8 +1,8 @@
 {
-  "name": "splitsmart-starter",
+  "name": "splitsmart-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "SplitSmart starter — the basic app you fork and ship in Hour 2 of the deepEntra Academy 'Build & Ship It' course.",
+  "description": "SplitSmart AI Demo — Natural-language group expense splitter built with Next.js 14, Gemini AI, and Supabase.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
