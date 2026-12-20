@@ -1,5 +1,7 @@
 # SplitSmart AI Demo (`splitsmart-demo`)
 
+[![Live Demo on Vercel](https://img.shields.io/badge/Live_Demo-splitsmart--demo--kappa.vercel.app-2563eb?style=flat-square&logo=vercel)](https://splitsmart-demo-kappa.vercel.app)
+
 An AI-ready natural-language group expense splitter built with **Next.js 14 (App Router)**, **Gemini API** (with zero-key NLP fallback), and **Supabase / localStorage** ledger persistence.
 
 ---
